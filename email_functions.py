@@ -2,6 +2,9 @@ from custom_functions import sql_fetch
 from custom_functions import ask_for_id
 import base64, webbrowser, os, random
 
+# Make sure the output folder exists before any email is written
+os.makedirs("html", exist_ok=True)
+
 def send_purchase_receipt():
     """Prepares an HTML purchase receipt for sending"""
 
@@ -169,7 +172,7 @@ def send_purchase_receipt():
     </div>
 
     <p>We thank ye,</p>
-    <h1>Kaer Mohern</h1>
+    <h1>Kaer Morhen</h1>
 '''
 
     # Generate the HTML 'footer'
@@ -495,7 +498,7 @@ def send_contract_email():
       </div>
 
       <p>We thank ye,</p>
-      <h1>Kaer Mohern</h1>
+      <h1>Kaer Morhen</h1>
   '''
 
       # Generate the HTML 'footer'
@@ -625,7 +628,7 @@ def send_contract_email():
       </div>
 
       <p>We thank ye,</p>
-      <h1>Kaer Mohern</h1>
+      <h1>Kaer Morhen</h1>
   '''
 
       # Generate the HTML 'footer'
